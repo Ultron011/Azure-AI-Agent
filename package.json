@@ -1,0 +1,32 @@
+{
+  "name": "azure-ai-agent",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "main": "index.js",
+  "directories": {
+    "example": "examples"
+  },
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "demo": "tsx examples/chatDemo.ts",
+    "chat": "tsx examples/interactiveChat.ts",
+    "inspect": "tsx examples/inspectMemories.ts",
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^25.1.0",
+    "ts-node": "^10.9.2",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "mem0ai": "^2.2.1",
+    "openai": "^6.17.0"
+  }
+}
